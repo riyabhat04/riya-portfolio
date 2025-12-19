@@ -1,0 +1,335 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Merriweather&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Merriweather', serif;
+  background: #fdfaf5;
+  color: #1f2933;
+}
+
+/* ---------- HEADINGS ---------- */
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+h1 { font-size: 3rem; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.3rem; }
+
+p { line-height: 1.6; }
+
+/* ---------- HOME ---------- */
+.home-section {
+  min-height: 100vh;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: url('https://i.imgur.com/jOIcpDj.jpeg') center/cover no-repeat fixed;
+  position: relative;
+}
+
+.home-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(253,250,245,0.3);
+}
+
+.home-section * {
+  position: relative;
+  z-index: 1;
+}
+
+.tagline {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 30px;
+}
+
+/* ---------- CARDS ---------- */
+.links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  text-decoration: none;
+  padding: 20px 30px;
+  border-radius: 16px;
+  background: white;
+  color: #1f2933;
+  font-weight: 600;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+/* ---------- SECTIONS ---------- */
+.content-section {
+  padding: 50px 20px;
+  position: relative;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.mini-icon {
+  font-size: 1.8rem;
+}
+
+/* ---------- BLOCKS ---------- */
+.block {
+  max-width: 900px;
+  margin: 20px auto;
+  background: rgba(255,255,255,0.9);
+  padding: 25px 25px 25px 60px;
+  border-radius: 16px;
+  position: relative;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.block-icon {
+  position: absolute;
+  left: 20px;
+  top: 25px;
+  font-size: 1.8rem;
+}
+
+/* ---------- BACKGROUNDS ---------- */
+.clinical-section::before {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:url('https://i.imgur.com/4i0kyGO.jpeg') center/cover no-repeat;
+  opacity:0.5;
+  z-index:-1;
+}
+
+.research-section::before {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:url('https://i.imgur.com/OFps8wm.png') center/cover no-repeat;
+  opacity:0.5;
+  z-index:-1;
+}
+
+.smiles-section::before {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:url('https://i.imgur.com/ORmylPL.jpeg') center/cover no-repeat;
+  opacity:0.5;
+  z-index:-1;
+}
+.contact-section::before {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:url('https://i.imgur.com/Af7mFO9.jpeg') center/cover no-repeat;
+  opacity:0.5;
+  z-index:-1;
+}
+/* ---------- CONTACT ---------- */
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  margin-bottom: 12px;
+}
+
+.contact-form button {
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  background: #1f2933;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.centered-contact {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* ---------- SCROLL ANIMATION ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* ---------- CONTACT SECTION FIX ---------- */
+
+.contact-block {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* FORM */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form label {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-family: 'Merriweather', serif;
+  font-size: 0.95rem;
+  margin-bottom: 16px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #1f2933;
+}
+
+/* BUTTON */
+.contact-form button {
+  margin-top: 10px;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  background: #1f2933;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.contact-form button:hover {
+  background: #000;
+  transform: translateY(-2px);
+}
+
+/* DIVIDER */
+.contact-divider {
+  height: 1px;
+  background: rgba(0,0,0,0.15);
+  width: 100%;
+}
+
+/* CENTERED ALT CONTACT */
+.centered-contact {
+  text-align: center;
+}
+
+.alt-contact {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+}
+/* ================= COLOR COORDINATION + ICON GLOWS ================= */
+
+/* Section header icon colors */
+.clinical-section .mini-icon { color: #10b981; }   /* green */
+.research-section .mini-icon { color: #8b5cf6; }   /* purple */
+.smiles-section .mini-icon { color: #f97316; }     /* orange */
+.contact-section .mini-icon { color: #ef4444; }    /* red */
+
+/* Default block icon */
+.block-icon {
+  color: #6b7280;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+/* Hover glow effects per section */
+.clinical-section .block:hover .block-icon {
+  color: #10b981;
+  text-shadow: 0 0 8px rgba(16,185,129,0.8),
+               0 0 16px rgba(16,185,129,0.6);
+}
+
+.research-section .block:hover .block-icon {
+  color: #8b5cf6;
+  text-shadow: 0 0 8px rgba(139,92,246,0.8),
+               0 0 16px rgba(139,92,246,0.6);
+}
+
+.smiles-section .block:hover .block-icon {
+  color: #f97316;
+  text-shadow: 0 0 8px rgba(249,115,22,0.8),
+               0 0 16px rgba(249,115,22,0.6);
+}
+
+.contact-section .block:hover .block-icon {
+  color: #ef4444;
+  text-shadow: 0 0 8px rgba(239,68,68,0.8),
+               0 0 16px rgba(239,68,68,0.6);
+}
+/* ================= HOMEPAGE ICON COLORS + GLOW ================= */
+
+/* Base icon styling on homepage */
+.home-section .card i {
+  margin-right: 10px;
+  font-size: 1.2rem;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+/* Clinical */
+.home-section .card:nth-child(1) i {
+  color: #10b981;
+}
+.home-section .card:nth-child(1):hover i {
+  text-shadow: 0 0 8px rgba(16,185,129,0.8),
+               0 0 16px rgba(16,185,129,0.6);
+}
+
+/* Research */
+.home-section .card:nth-child(2) i {
+  color: #8b5cf6;
+}
+.home-section .card:nth-child(2):hover i {
+  text-shadow: 0 0 8px rgba(139,92,246,0.8),
+               0 0 16px rgba(139,92,246,0.6);
+}
+
+/* Smiles */
+.home-section .card:nth-child(3) i {
+  color: #f97316;
+}
+.home-section .card:nth-child(3):hover i {
+  text-shadow: 0 0 8px rgba(249,115,22,0.8),
+               0 0 16px rgba(249,115,22,0.6);
+}
+
+/* Contact */
+.home-section .card:nth-child(4) i {
+  color: #ef4444;
+}
+.home-section .card:nth-child(4):hover i {
+  text-shadow: 0 0 8px rgba(239,68,68,0.8),
+               0 0 16px rgba(239,68,68,0.6);
+}/* ================= SMOOTH SCROLL ================= */
+html {
+  scroll-behavior: smooth;
+}
